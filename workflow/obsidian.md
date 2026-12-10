@@ -5,6 +5,9 @@
 - скопировать в него папку дефолтной конфигурации
 - переименовать папку дефолтной конфигурации
 - открыть обсидиан и изменить путь к папке конфигурации
+- удалить папку .obsidian
+
+`/mnt/dev/github.com/devAItester/dotfiles/config-base/obsidian/.obsidian-mymac-arch`
 
 `/mnt/dev/github.com/devAItester/dotfiles/config-base/obsidian`
 
