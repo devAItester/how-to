@@ -11,7 +11,7 @@
 
 `/mnt/dev/github.com/devAItester/dotfiles/config-base/obsidian/.obsidian-H310-win`
 
-`/mnt/dev/github.com/devAItester/dotfiles/config-base/obsidian`
+
 
 ---
 # setup
