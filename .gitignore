@@ -11,7 +11,7 @@ ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
 .directory
-.Trash--*
+.Trash-*/
 *~
 *.tmp
 *.temp
